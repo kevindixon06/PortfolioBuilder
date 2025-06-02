@@ -1,0 +1,33 @@
+node_modules
+.DS_Store
+.env
+coverage
+.tmp
+.cache
+# random shuffle below
+.DS_Store
+logs
+node_modules
+.vscode
+.env.local
+*.log
+.tmp
+.idea
+.cache
+# python-ish extras shuffled
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+htmlcov/
+db.sqlite3
+profile_default/
+docs/_build/
+downloads/
+ENV/
+ipython_config.py
+.ropeproject
+.spyproject
+.webassets-cache
